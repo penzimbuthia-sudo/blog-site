@@ -21,7 +21,7 @@ function App() {
   return (
     <div className="App">
       {/* Header receives blog name */}
-     < Header name = "Penzi's Blog" />
+     < Header name = "My Blog" />
     <div>
       {/* About section receives image + description */}
       <About 

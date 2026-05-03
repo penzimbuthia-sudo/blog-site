@@ -16,6 +16,12 @@ test("renders about section", () => {
 
 test("renders articles", () => {
   render(<App />);
-  expect(screen.getByText(/first post/i)).toBeInTheDocument();
-  expect(screen.getByText(/second post/i)).toBeInTheDocument();
+  expect(
+    screen.getByRole("heading", { name: /first post/i })
+  ).toBeInTheDocument();
+
+  expect(
+    screen.getByRole("heading", { name: /second post/i })
+  ).toBeInTheDocument();
+ 
 });
